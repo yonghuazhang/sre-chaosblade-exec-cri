@@ -19,14 +19,14 @@ package exec
 import (
 	"context"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 	"path"
 	"strconv"
 	"strings"
 
-	"github.com/chaosblade-io/chaosblade-exec-cri/version"
-	"github.com/chaosblade-io/chaosblade-spec-go/channel"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri/version"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 )
 
 var defaultBladeTarFilePath = fmt.Sprintf("/opt/chaosblade-%s.tar.gz", version.BladeVersion)

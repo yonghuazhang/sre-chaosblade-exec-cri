@@ -21,7 +21,7 @@ import (
 	"io"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 
 	"github.com/docker/docker/api/types"
 	"github.com/docker/docker/client"

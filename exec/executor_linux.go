@@ -17,10 +17,10 @@
 package exec
 
 import (
-	"github.com/chaosblade-io/chaosblade-exec-cri/exec/container"
-	"github.com/chaosblade-io/chaosblade-exec-cri/exec/container/containerd"
-	"github.com/chaosblade-io/chaosblade-exec-cri/exec/container/docker"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri/exec/container"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri/exec/container/containerd"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri/exec/container/docker"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 )
 
 func GetClientByRuntime(expModel *spec.ExpModel) (container.Container, error) {

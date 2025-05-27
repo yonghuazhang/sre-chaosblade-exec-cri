@@ -18,7 +18,7 @@ package docker
 import (
 	"context"
 
-	"github.com/chaosblade-io/chaosblade-exec-cri/exec/container"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri/exec/container"
 )
 
 func (c *Client) ExecContainer(ctx context.Context, containerId, command string) (output string, err error) {

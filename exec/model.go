@@ -18,14 +18,14 @@ package exec
 
 import (
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/cpu"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/disk"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/file"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/mem"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/network"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/network/tc"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/process"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/cpu"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/disk"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/file"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/mem"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/network"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/network/tc"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/process"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 )
 
 type ResourceExpModelSpec interface {

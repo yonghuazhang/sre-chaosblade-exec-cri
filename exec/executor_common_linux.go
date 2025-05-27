@@ -28,11 +28,11 @@ import (
 	"syscall"
 	"time"
 
-	osexec "github.com/chaosblade-io/chaosblade-exec-os/exec"
-	"github.com/chaosblade-io/chaosblade-exec-os/exec/model"
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
+	osexec "github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os/exec/model"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 
 	"github.com/containerd/cgroups"
 	cgroupsv2 "github.com/containerd/cgroups/v2"

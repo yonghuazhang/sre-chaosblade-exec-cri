@@ -22,16 +22,16 @@ import (
 	"io"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
 	"github.com/docker/docker/api/types"
 	containertype "github.com/docker/docker/api/types/container"
 	"github.com/docker/docker/api/types/filters"
 	"github.com/docker/docker/api/types/network"
 	"github.com/docker/docker/api/types/versions"
 	"github.com/docker/docker/client"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
-	"github.com/chaosblade-io/chaosblade-exec-cri/exec/container"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri/exec/container"
 )
 
 var cli *Client

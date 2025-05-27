@@ -1,15 +1,15 @@
-module github.com/chaosblade-io/chaosblade-exec-cri
+module github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri
 
 go 1.20
 
 require (
-	github.com/chaosblade-io/chaosblade-exec-os v1.7.4
-	github.com/chaosblade-io/chaosblade-spec-go v1.7.4
 	github.com/containerd/cgroups v1.0.2-0.20210605143700-23b51209bf7b
 	github.com/containerd/containerd v1.5.9
 	github.com/docker/docker v0.0.0-20180612054059-a9fbbdc8dd87
 	github.com/gogo/protobuf v1.3.2
 	github.com/opencontainers/runtime-spec v1.0.3-0.20210326190908-1c3f411f0417
+	github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5
+	github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5
 )
 
 require (
@@ -46,7 +46,6 @@ require (
 	github.com/opencontainers/runc v1.0.2 // indirect
 	github.com/opencontainers/selinux v1.8.2 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
-	github.com/rogpeppe/go-internal v1.11.0 // indirect
 	github.com/shirou/gopsutil v3.21.11+incompatible // indirect
 	github.com/sirupsen/logrus v1.8.1 // indirect
 	github.com/tklauser/go-sysconf v0.3.9 // indirect
@@ -65,5 +64,4 @@ require (
 	google.golang.org/grpc v1.39.0 // indirect
 	google.golang.org/protobuf v1.27.1 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.0.0 // indirect
-	gopkg.in/yaml.v2 v2.4.0 // indirect
 )

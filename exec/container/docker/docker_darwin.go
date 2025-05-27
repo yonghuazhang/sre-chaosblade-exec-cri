@@ -19,14 +19,14 @@ import (
 	"bytes"
 	"context"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
 	"github.com/docker/docker/api/types"
 	"github.com/docker/docker/pkg/stdcopy"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 	"os"
 	"strings"
 )
 
-//execContainer with command which does not contain "sh -c" in the target container
+// execContainer with command which does not contain "sh -c" in the target container
 func execContainerWithConf(ctx context.Context, containerId, command string, config types.ExecConfig, c *Client) (output string, err error) {
 	log.Infof(ctx, "execute command: %s", strings.Join(config.Cmd, " "))
 	id, err := c.client.ContainerExecCreate(ctx, containerId, config)
