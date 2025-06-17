@@ -633,10 +633,10 @@ github.com/yusufpapurcu/wmi v1.2.4/go.mod h1:SBZ9tNy3G9/m5Oi98Zks0QjeHVDvuK0qfxQ
 github.com/yvasiyarov/go-metrics v0.0.0-20140926110328-57bccd1ccd43/go.mod h1:aX5oPXxHm3bOH+xeAttToC8pqch2ScQN/JoXYupl6xs=
 github.com/yvasiyarov/gorelic v0.0.0-20141212073537-a9bba5b9ab50/go.mod h1:NUSPSUX/bi6SeDMUh6brw0nXpxHnc96TguQh0+r/ssA=
 github.com/yvasiyarov/newrelic_platform_go v0.0.0-20140908184405-b21fdbd4370f/go.mod h1:GlGEuHIJweS1mbCqG+7vt2nvWLzLLnRHbXz5JKd/Qbg=
-github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5 h1:D1Rfarvj0yv/t8ZifA2JEder15RrgoR+hDAmyXcuc2Y=
+github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5 h1:ga0MEqE0eGfrTNpaV6onM9jvEV6MqXXnvg9Mn7bQzX8=
 github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5/go.mod h1:KVsxMTtZXeNlkePW4Ta5DFhX01plOScG8dqMiXLr6Xg=
-github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5 h1:Aed9JyUOwdZXlvl22my48igUp5IfmMEOd6db/xBMQL0=
-github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5/go.mod h1:eRZAZ22DbPQLE9A0q0cMxSBynYv7OHbIwsGBGVsLfaY=
+github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5 h1:e9jFBeJcsw1nn2QGj5lTXJjNIvTWxxUTnjM51mcLP1o=
+github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5/go.mod h1:HNzetzJKBuqsx00vrqVa0sneFQQ89gAIxqN9CE7kV6g=
 go.etcd.io/bbolt v1.3.2/go.mod h1:IbVyRI1SCnLcuJnV2u8VeU0CEYM7e686BmAb1XKL+uU=
 go.etcd.io/bbolt v1.3.3/go.mod h1:IbVyRI1SCnLcuJnV2u8VeU0CEYM7e686BmAb1XKL+uU=
 go.etcd.io/bbolt v1.3.5/go.mod h1:G5EMThwa9y8QZGBClrRx5EY+Yw9kAhnjy3bSjsnlVTQ=
@@ -954,6 +954,7 @@ gopkg.in/alecthomas/kingpin.v2 v2.2.6/go.mod h1:FMv+mEhP44yOT+4EoQTLFTRgOQ1FBLks
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
 gopkg.in/check.v1 v1.0.0-20141024133853-64131543e789/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
 gopkg.in/check.v1 v1.0.0-20180628173108-788fd7840127/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
+gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 h1:YR8cESwS4TdDjEe65xsg0ogRM/Nc3DYOhEAlW+xobZo=
 gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
 gopkg.in/cheggaaa/pb.v1 v1.0.25/go.mod h1:V/YB90LKu/1FcN3WVnfiiE5oMCibMjukxqG/qStrOgw=
 gopkg.in/errgo.v2 v2.1.0/go.mod h1:hNsd1EY+bozCKY1Ytp96fpM3vjJbqLJn88ws8XvfDNI=
