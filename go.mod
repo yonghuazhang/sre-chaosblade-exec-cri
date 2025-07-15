@@ -8,8 +8,8 @@ require (
 	github.com/docker/docker v0.0.0-20180612054059-a9fbbdc8dd87
 	github.com/gogo/protobuf v1.3.2
 	github.com/opencontainers/runtime-spec v1.0.3-0.20210326190908-1c3f411f0417
-	github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.5
-	github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.5
+	github.gopayinc.com.cn/SRE/sre-chaosblade-exec-os v1.7.6
+	github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go v1.7.6
 )
 
 require (
